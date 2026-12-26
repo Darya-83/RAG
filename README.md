@@ -22,7 +22,7 @@ The pipeline consists of five main stages:
 
 **1. Document Processing**
 - Extract Persian text from DOCX documents using `python-docx`.
-- Normalize and tokenize Persian text using Hazm.
+- Normalize and tokenize Persian text using shekar.
 - Split documents into chunks of 200 tokens with 40-token overlap.
 - Store processed chunks using Pandas and Parquet.
 
@@ -52,7 +52,7 @@ The generation prompt instructs the LLM to rely on the retrieved context and avo
 | Component | Technology |
 |---|---|
 | Language | Python |
-| Persian NLP | Hazm |
+| Persian NLP | shekar |
 | Data Processing | Pandas, NumPy |
 | Sparse Retrieval | BM25s |
 | Embeddings | multilingual-e5-base |
